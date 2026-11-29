@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T05:27:11Z",
+  "generatedAt": "2026-11-29T08:01:21Z",
   "baseUrl": "https://tomanlam.github.io/chameleon-support",
   "packs": [
     {
@@ -8,17 +8,18 @@
       "kind": "filter",
       "title": "CineStill 800T",
       "shortBadge": "800T",
-      "subtitle": "Tungsten 3200K \u00b7 Film Halation",
-      "summary": "Modeled on remjet-removed 35mm motion-picture tungsten stock (EI 800 / 3200K). Renders authentic crimson-orange highlight halation around neon signs, streetlamps, and bright reflections with cool teal shadows and cinema grain.",
-      "packVersion": 1,
-      "contentHash": "1e28dc519d357e06",
-      "releaseNotes": "v1 \u2014 Dual-stage physical film halation GPU shader recipe, 17\u00d717\u00d717 Vision3 500T 3D .cube LUT, and skeuomorphic 3\u00d74 isometric canister artwork.",
-      "basePath": "/packs/filter-cinestill-800t/v1",
-      "totalBytes": 677389,
+      "subtitle": "Tungsten 3200K \u00b7 Luminous Halation",
+      "summary": "Modeled on remjet-removed 35mm motion-picture tungsten stock (EI 800 / 3200K). Combines soft incandescent optical bloom with multi-layer orange-crimson highlight halation around streetlamps, neon lightboxes, and headlights over cool teal night shadows.",
+      "packVersion": 2,
+      "versionName": "1.1",
+      "contentHash": "c681c605852df23e",
+      "releaseNotes": "v1.1 \u2014 Upgraded 4-layer luminous optical glow & remjet-free crimson halation shader, photorealistic Hong Kong night street preview, and refined Vision3 500T tungsten shadows.",
+      "basePath": "/packs/filter-cinestill-800t/v2",
+      "totalBytes": 956916,
       "pricing": {
         "tier": "paid",
         "productId": "com.tomanlam.chameleon.pack.filter.cinestill800t",
-        "fallbackPriceDisplay": "HK$8.00"
+        "fallbackPriceDisplay": "HK$7.00"
       },
       "accentHex": "#E62B2B",
       "swatchHex": [
@@ -27,11 +28,13 @@
       ],
       "previewImagePath": "artwork/cinestill_800t_isometric.png",
       "bundledFallbackAssetName": "FilterCineStill800TIsometric",
+      "previewPhotoPath": "preview/sample_night_before.jpg",
+      "bundledPreviewPhotoName": "CineStillPreviewPhoto",
       "assets": [
         {
           "path": "manifest.json",
-          "sha256": "8220166b911cf4ee44c2dcd1f55b43ea9f5e174f55b7a600fc9d6cdf03f02d22",
-          "bytes": 1490,
+          "sha256": "bfcae2a04202a4a66d2471bef0d285974bda18340941ad02c33e39bd69370e7b",
+          "bytes": 1767,
           "kind": "manifest"
         },
         {
@@ -39,6 +42,12 @@
           "sha256": "9b346366ccdb04664de4ba137dcb50d66edd790921403e7510afb540552186dc",
           "bytes": 543103,
           "kind": "artwork"
+        },
+        {
+          "path": "preview/sample_night_before.jpg",
+          "sha256": "35a24557b168f99fc6d0ce24383f7cb8e26b47c8d3763080c56eb1fb41225d4b",
+          "bytes": 279250,
+          "kind": "preview"
         },
         {
           "path": "luts/cinestill_800t.cube",

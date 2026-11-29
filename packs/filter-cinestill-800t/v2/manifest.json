@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "packId": "filter-cinestill-800t",
+  "kind": "filter",
+  "packVersion": 2,
+  "versionName": "1.1",
+  "title": "CineStill 800T",
+  "shortBadge": "800T",
+  "subtitle": "Tungsten 3200K \u00b7 Luminous Halation",
+  "accentHex": "#E62B2B",
+  "swatchHex": [
+    "#E62B2B",
+    "#1A5872"
+  ],
+  "artworkPath": "artwork/cinestill_800t_isometric.png",
+  "previewPhotoPath": "preview/sample_night_before.jpg",
+  "items": [
+    {
+      "id": "cinestill-800t",
+      "displayName": "CineStill 800T",
+      "shortBadge": "800T",
+      "subtitle": "Tungsten 3200K \u00b7 Luminous Halation",
+      "accentHex": "#E62B2B",
+      "swatchHex": [
+        "#E62B2B",
+        "#1A5872"
+      ],
+      "artworkPath": "artwork/cinestill_800t_isometric.png",
+      "lutPath": "luts/cinestill_800t.cube",
+      "recipe": {
+        "temperatureTarget": 7050,
+        "tintTarget": 3,
+        "saturation": 1.08,
+        "contrast": 1.03,
+        "brightness": 0.0,
+        "vibrance": 0.12,
+        "halation": {
+          "enabled": true,
+          "threshold": 0.56,
+          "innerRadiusRatio": 0.0075,
+          "outerRadiusRatio": 0.024,
+          "innerIntensity": 0.98,
+          "outerIntensity": 0.98,
+          "innerRGB": [
+            1.0,
+            0.38,
+            0.07
+          ],
+          "outerRGB": [
+            1.0,
+            0.1,
+            0.04
+          ],
+          "glowIntensity": 0.38,
+          "glowRadiusRatio": 0.018,
+          "atmosphereIntensity": 0.48,
+          "atmosphereRadiusRatio": 0.048,
+          "additiveBlending": false
+        },
+        "grainStrength": 0.24,
+        "grainSize": 1.08,
+        "vignetteIntensity": 0.35,
+        "vignetteRadius": 1.75
+      }
+    }
+  ],
+  "contentHash": "c681c605852df23e"
+}
