@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "packId": "filter-cinestill-800t",
+  "kind": "filter",
+  "packVersion": 1,
+  "title": "CineStill 800T",
+  "shortBadge": "800T",
+  "subtitle": "Tungsten 3200K \u00b7 Film Halation",
+  "accentHex": "#E62B2B",
+  "swatchHex": [
+    "#E62B2B",
+    "#1A5872"
+  ],
+  "artworkPath": "artwork/cinestill_800t_isometric.png",
+  "items": [
+    {
+      "id": "cinestill-800t",
+      "displayName": "CineStill 800T",
+      "shortBadge": "800T",
+      "subtitle": "Tungsten 3200K \u00b7 Red Halation",
+      "accentHex": "#E62B2B",
+      "swatchHex": [
+        "#E62B2B",
+        "#1A5872"
+      ],
+      "artworkPath": "artwork/cinestill_800t_isometric.png",
+      "lutPath": "luts/cinestill_800t.cube",
+      "recipe": {
+        "temperatureTarget": 7150,
+        "tintTarget": 4,
+        "saturation": 1.06,
+        "contrast": 1.04,
+        "brightness": 0.0,
+        "vibrance": 0.12,
+        "halation": {
+          "enabled": true,
+          "threshold": 0.72,
+          "innerRadiusRatio": 0.011,
+          "outerRadiusRatio": 0.03,
+          "innerIntensity": 0.88,
+          "outerIntensity": 0.76,
+          "innerRGB": [
+            1.0,
+            0.36,
+            0.08
+          ],
+          "outerRGB": [
+            1.0,
+            0.08,
+            0.04
+          ]
+        },
+        "grainStrength": 0.28,
+        "grainSize": 1.12,
+        "vignetteIntensity": 0.55,
+        "vignetteRadius": 1.65
+      }
+    }
+  ],
+  "contentHash": "1e28dc519d357e06"
+}
