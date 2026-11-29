@@ -14,6 +14,7 @@
   ],
   "artworkPath": "artwork/cinestill_800t_isometric.png",
   "previewPhotoPath": "preview/sample_night_before.jpg",
+  "previewAfterPhotoPath": "preview/sample_night_after.jpg",
   "items": [
     {
       "id": "cinestill-800t",
@@ -64,5 +65,5 @@
       }
     }
   ],
-  "contentHash": "c681c605852df23e"
+  "contentHash": "2bb1c444ef423486"
 }

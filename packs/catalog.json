@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T08:01:21Z",
+  "generatedAt": "2026-11-29T08:06:37Z",
   "baseUrl": "https://tomanlam.github.io/chameleon-support",
   "packs": [
     {
@@ -12,10 +12,10 @@
       "summary": "Modeled on remjet-removed 35mm motion-picture tungsten stock (EI 800 / 3200K). Combines soft incandescent optical bloom with multi-layer orange-crimson highlight halation around streetlamps, neon lightboxes, and headlights over cool teal night shadows.",
       "packVersion": 2,
       "versionName": "1.1",
-      "contentHash": "c681c605852df23e",
+      "contentHash": "2bb1c444ef423486",
       "releaseNotes": "v1.1 \u2014 Upgraded 4-layer luminous optical glow & remjet-free crimson halation shader, photorealistic Hong Kong night street preview, and refined Vision3 500T tungsten shadows.",
       "basePath": "/packs/filter-cinestill-800t/v2",
-      "totalBytes": 956916,
+      "totalBytes": 1246618,
       "pricing": {
         "tier": "paid",
         "productId": "com.tomanlam.chameleon.pack.filter.cinestill800t",
@@ -29,12 +29,48 @@
       "previewImagePath": "artwork/cinestill_800t_isometric.png",
       "bundledFallbackAssetName": "FilterCineStill800TIsometric",
       "previewPhotoPath": "preview/sample_night_before.jpg",
+      "previewAfterPhotoPath": "preview/sample_night_after.jpg",
       "bundledPreviewPhotoName": "CineStillPreviewPhoto",
+      "previewRecipe": {
+        "temperatureTarget": 7050,
+        "tintTarget": 3,
+        "saturation": 1.08,
+        "contrast": 1.03,
+        "brightness": 0.0,
+        "vibrance": 0.12,
+        "halation": {
+          "enabled": true,
+          "threshold": 0.56,
+          "innerRadiusRatio": 0.0075,
+          "outerRadiusRatio": 0.024,
+          "innerIntensity": 0.98,
+          "outerIntensity": 0.98,
+          "innerRGB": [
+            1.0,
+            0.38,
+            0.07
+          ],
+          "outerRGB": [
+            1.0,
+            0.1,
+            0.04
+          ],
+          "glowIntensity": 0.38,
+          "glowRadiusRatio": 0.018,
+          "atmosphereIntensity": 0.48,
+          "atmosphereRadiusRatio": 0.048,
+          "additiveBlending": false
+        },
+        "grainStrength": 0.24,
+        "grainSize": 1.08,
+        "vignetteIntensity": 0.35,
+        "vignetteRadius": 1.75
+      },
       "assets": [
         {
           "path": "manifest.json",
-          "sha256": "bfcae2a04202a4a66d2471bef0d285974bda18340941ad02c33e39bd69370e7b",
-          "bytes": 1767,
+          "sha256": "5407ae8cfef8e758715d4f4b53e8951fde0eb439b07797bdfa66eb04772fafad",
+          "bytes": 1828,
           "kind": "manifest"
         },
         {
@@ -47,6 +83,12 @@
           "path": "preview/sample_night_before.jpg",
           "sha256": "35a24557b168f99fc6d0ce24383f7cb8e26b47c8d3763080c56eb1fb41225d4b",
           "bytes": 279250,
+          "kind": "preview"
+        },
+        {
+          "path": "preview/sample_night_after.jpg",
+          "sha256": "e2272e7c57dae23e0f7d79b1813e947c3826411f5b47f6cd9b80057635ff053e",
+          "bytes": 289641,
           "kind": "preview"
         },
         {
