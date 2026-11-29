@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T05:23:59Z",
+  "generatedAt": "2026-11-29T05:27:11Z",
   "baseUrl": "https://tomanlam.github.io/chameleon-support",
   "packs": [
     {
@@ -14,7 +14,7 @@
       "contentHash": "1e28dc519d357e06",
       "releaseNotes": "v1 \u2014 Dual-stage physical film halation GPU shader recipe, 17\u00d717\u00d717 Vision3 500T 3D .cube LUT, and skeuomorphic 3\u00d74 isometric canister artwork.",
       "basePath": "/packs/filter-cinestill-800t/v1",
-      "totalBytes": 677388,
+      "totalBytes": 677389,
       "pricing": {
         "tier": "paid",
         "productId": "com.tomanlam.chameleon.pack.filter.cinestill800t",
@@ -30,8 +30,8 @@
       "assets": [
         {
           "path": "manifest.json",
-          "sha256": "ae15995d8a42bb3fab9a5b19b12ca8404cafc269d74158f78497ec1e3763b505",
-          "bytes": 1489,
+          "sha256": "8220166b911cf4ee44c2dcd1f55b43ea9f5e174f55b7a600fc9d6cdf03f02d22",
+          "bytes": 1490,
           "kind": "manifest"
         },
         {

@@ -34,20 +34,20 @@
         "vibrance": 0.12,
         "halation": {
           "enabled": true,
-          "threshold": 0.72,
-          "innerRadiusRatio": 0.011,
-          "outerRadiusRatio": 0.03,
-          "innerIntensity": 0.88,
-          "outerIntensity": 0.76,
+          "threshold": 0.64,
+          "innerRadiusRatio": 0.012,
+          "outerRadiusRatio": 0.032,
+          "innerIntensity": 1.35,
+          "outerIntensity": 1.15,
           "innerRGB": [
             1.0,
-            0.36,
-            0.08
+            0.34,
+            0.06
           ],
           "outerRGB": [
             1.0,
-            0.08,
-            0.04
+            0.07,
+            0.03
           ]
         },
         "grainStrength": 0.28,
